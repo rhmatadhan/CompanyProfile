@@ -1,0 +1,40 @@
+// TERMINAL
+
+1. ls / ls a = Menampilkan File dan Folder
+2. clear = Membersihkan
+3. pwd = Menampilkan path yang sedang digunakan
+4. cd = Pindah folder satu ke folder lain
+5. mkdir = Membuat folder
+6. ls --help
+7. touch = Membuat file
+8. rm = Hapus file atau folder
+
+// GIT
+Create
+- git init
+- git clone
+
+Make a Change
+- git add <file>
+- git add .
+- git commit -m "<Message>"
+- git reset <file>
+- git reset --hard
+
+Observe
+- git status
+- git diff
+- git show
+- git log
+
+Sync
+- git push
+- git pull
+- git fetch
+- git push
+
+Branch
+- git branch
+- git checkout
+- git merge
+- git tag.
